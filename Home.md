@@ -12,4 +12,4 @@ Please add tested printers to the list.
 
 ## Supporting the project
 
-If you would like to donate printers to the project for testing, please contact probonopd.
+If you would like to donate printers to the project for testing, please contact probonopd at puredarwin dot org.
