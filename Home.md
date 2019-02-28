@@ -10,4 +10,6 @@ Please add tested printers to the list.
 |Renkforce|RF100|RF100v2 2.2|OK|probonopd|
 |...|   |   |   |   |
 
+## Supporting the project
+
 If you would like to donate printers to the project for testing, please contact probonopd.
