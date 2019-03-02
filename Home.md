@@ -8,6 +8,7 @@ Please add tested printers to the list.
 |---|---|---|---|---|
 |Prusa Research|Original i3 MK2S|3.0.12-RC2|OK|probonopd|
 |Renkforce|RF100|RF100v2 2.2|OK|probonopd|
+|Anet|A8|Marlin 1.1.9| |chepo92|
 |...|   |   |   |   |
 
 ## Supporting the project
